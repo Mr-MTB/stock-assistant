@@ -1,0 +1,39 @@
+[12:24 PM New York | 8:24 PM your time] Run started at 12:24 PM New York (8:24 PM your time).
+[12:24 PM New York | 8:24 PM your time] 👀 Mon Nov 30 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.55% today ✅
+1. MU: buy above $688.30 (volume 9% of a normal day already)
+2. META: buy above $637.05 (volume 6% of a normal day already) 📰
+3. GOOGL: buy above $282.32 (volume 5% of a normal day already)
+4. DIS: buy above $128.00 (volume 4% of a normal day already) 📰
+5. COIN: buy above $108.18 (volume 4% of a normal day already) 📰
+Up to 3 trades today, about 573 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:24 PM New York | 8:24 PM your time] Started late, so breakouts before 12:23 PM New York are skipped.
+[12:24 PM New York | 8:24 PM your time] ✅ BOUGHT MU (trade 1 of 3 today): 0.2193 shares at $696.95 (≈ 573 SAR)
+Stop $679.15 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.55% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[2:13 PM New York | 10:13 PM your time] ✅ BOUGHT DIS (trade 2 of 3 today): 1.1941 shares at $128.02 (≈ 573 SAR)
+Stop $127.63 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.66% today ✅
+📰 News (last 24 hours):
+• Disney's 'Hexed' Opens to Disappointing Box Office Results
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[2:58 PM New York | 10:58 PM your time] ⚠️ DIS is close to the STOP: now $127.73, stop $127.63
+Loss right now: -2.5 SAR (-0.44%)
+[3:05 PM New York | 11:05 PM your time] ⏳ MU: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $698.82 | Profit right now: +0.3 SAR (+0.06%)
+[3:05 PM New York | 11:05 PM your time] ⏳ DIS: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $128.05 | Loss right now: -1.1 SAR (-0.19%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD MU at $698.04 (end-of-day sale) after 176 min, trade 1 of 3 today
+❌ LOSS: -0.3 SAR (-0.05%)
+Balance: 1,720 SAR | Since start: 25 wins, 81 losses, net -280.4 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD DIS at $128.18 (end-of-day sale) after 67 min, trade 2 of 3 today
+❌ LOSS: -0.5 SAR (-0.09%)
+Balance: 1,719 SAR | Since start: 25 wins, 82 losses, net -280.8 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Mon Nov 30
+Today: 2 trades, -0.8 SAR (-0.05%)
+Balance: 1,719 SAR | Since start: -280.8 SAR (-14.0%), 25 wins, 82 losses, net -280.8 SAR
+

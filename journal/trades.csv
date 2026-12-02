@@ -106,3 +106,6 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-11-27,SHOP,1,10:38 AM,12:20 PM,102,142.1620,141.3900,140.5325,,153.7000,-1.1565,-0.7525,loss,time,1.1531,yes,Canadian Tech Leaders Urge Domestic Data Centre Construction,0.0595,2.1144,4.2668
 2026-11-30,MU,1,12:24 PM,3:20 PM,176,696.9460,698.0440,679.1500,,152.8700,-0.0804,-0.0526,loss,time,0.5495,no,,0.0917,2.6677,4.3316
 2026-11-30,DIS,4,2:13 PM,3:20 PM,67,128.0220,128.1800,127.6350,,152.8700,-0.1326,-0.0867,loss,time,0.6599,yes,Disney's 'Hexed' Opens to Disappointing Box Office Results,0.0418,0.5718,-0.0863
+2026-12-02,PEP,4,9:36 AM,9:39 AM,3,142.9220,142.4600,142.6825,,152.8000,-0.8143,-0.5329,loss,stop,-0.2395,yes,Polenergia Subsidiary Wins Court Case Against Jeronimo Martins Polska,0.0359,0.4231,1.0155
+2026-12-02,KO,2,9:37 AM,10:05 AM,28,95.3060,94.7800,94.7825,,152.8000,-1.1633,-0.7613,loss,stop,-0.2111,yes,The Coca-Cola Company and Regal Global Entertainment Announce Global Beverage Partnership | Coca-Cola Collaborates on Intelligent Color-Changing Packaging Technology,0.0457,0.7099,0.5744
+2026-12-02,BA,5,9:40 AM,11:37 AM,118,175.4260,174.3220,174.6675,,152.8000,-1.2815,-0.8387,loss,stop,-0.2381,yes,"Archer Aviation Closes Acquisition of Boeing's Wisk, Insitu and SkyGrid | Centrum Holding in negotiations to acquire Boeing 777 freighters",0.0282,0.5742,0.3457

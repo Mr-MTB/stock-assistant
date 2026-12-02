@@ -1,0 +1,48 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Wed Dec 2 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.20% today ✅
+1. AMGN: buy above $482.88 (volume 5% of a normal day already) 📰
+2. KO: buy above $95.12 (volume 5% of a normal day already) 📰
+3. LLY: buy above $1416.35 (volume 4% of a normal day already) 📰
+4. PEP: buy above $142.99 (volume 4% of a normal day already) 📰
+5. BA: buy above $175.17 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 573 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT PEP (trade 1 of 3 today): 1.0691 shares at $142.92 (≈ 573 SAR)
+Stop $142.68 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.24% today ✅
+📰 News (last 24 hours):
+• Polenergia Subsidiary Wins Court Case Against Jeronimo Martins Polska
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT KO (trade 2 of 3 today): 1.6033 shares at $95.31 (≈ 573 SAR)
+Stop $94.78 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.21% today ✅
+📰 News (last 24 hours):
+• The Coca-Cola Company and Regal Global Entertainment Announce Global Beverage Partnership
+• Coca-Cola Collaborates on Intelligent Color-Changing Packaging Technology
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:39 AM New York | 5:39 PM your time] 🛑 SOLD PEP at $142.46 (hit stop) after 3 min, trade 1 of 3 today
+❌ LOSS: -3.1 SAR (-0.53%)
+Balance: 1,716 SAR | Since start: 25 wins, 83 losses, net -283.9 SAR
+[9:40 AM New York | 5:40 PM your time] ✅ BOUGHT BA (trade 3 of 3 today): 0.8710 shares at $175.43 (≈ 573 SAR)
+Stop $174.67 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.24% today ✅
+📰 News (last 24 hours):
+• Archer Aviation Closes Acquisition of Boeing's Wisk, Insitu and SkyGrid
+• Centrum Holding in negotiations to acquire Boeing 777 freighters
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:52 AM New York | 5:52 PM your time] ⚠️ KO is close to the STOP: now $94.89, stop $94.78
+Loss right now: -3.7 SAR (-0.65%)
+[10:05 AM New York | 6:05 PM your time] 🛑 SOLD KO at $94.78 (hit stop) after 28 min, trade 2 of 3 today
+❌ LOSS: -4.4 SAR (-0.76%)
+Balance: 1,712 SAR | Since start: 25 wins, 84 losses, net -288.2 SAR
+[10:30 AM New York | 6:30 PM your time] ⚠️ BA is close to the STOP: now $174.85, stop $174.67
+Loss right now: -3.1 SAR (-0.54%)
+[11:37 AM New York | 7:37 PM your time] 🛑 SOLD BA at $174.32 (hit stop) after 118 min, trade 3 of 3 today
+❌ LOSS: -4.8 SAR (-0.84%)
+Balance: 1,707 SAR | Since start: 25 wins, 85 losses, net -293.0 SAR
+[11:38 AM New York | 7:38 PM your time] 📊 End of day, Wed Dec 2
+Today: 3 trades, -12.2 SAR (-0.71%)
+Balance: 1,707 SAR | Since start: -293.0 SAR (-14.7%), 25 wins, 85 losses, net -293.0 SAR
+

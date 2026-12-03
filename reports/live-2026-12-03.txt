@@ -1,0 +1,49 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Thu Dec 3 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.71% today ✅
+1. TXN: buy above $288.12 (volume 10% of a normal day already) 📰
+2. CSCO: buy above $106.85 (volume 7% of a normal day already) 📰
+3. COST: buy above $1099.08 (volume 4% of a normal day already) 📰
+4. MU: buy above $750.02 (volume 4% of a normal day already) 📰
+5. INTC: buy above $61.93 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 569 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT TXN (trade 1 of 3 today): 0.5257 shares at $288.62 (≈ 569 SAR)
+Stop $286.54 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.68% today ✅
+📰 News (last 24 hours):
+• Goldman Sachs Upgrades Texas Instruments to Neutral From Sell
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT MU (trade 2 of 3 today): 0.2026 shares at $748.97 (≈ 569 SAR)
+Stop $743.95 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.63% today ✅
+📰 News (last 24 hours):
+• Goldman Sachs Upgrades Micron Technology to Buy From Neutral
+• Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT INTC (trade 3 of 3 today): 2.4451 shares at $62.05 (≈ 569 SAR)
+Stop $61.48 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.63% today ✅
+📰 News (last 24 hours):
+• Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:38 AM New York | 5:38 PM your time] 🛑 SOLD MU at $742.23 (hit stop) after 1 min, trade 1 of 3 today
+❌ LOSS: -6.3 SAR (-1.11%)
+Balance: 1,701 SAR | Since start: 25 wins, 86 losses, net -299.3 SAR
+[9:38 AM New York | 5:38 PM your time] ⚠️ INTC is close to the STOP: now $61.59, stop $61.48
+Loss right now: -5.5 SAR (-0.96%)
+[9:45 AM New York | 5:45 PM your time] ⚠️ TXN is close to the STOP: now $287.03, stop $286.54
+Loss right now: -4.3 SAR (-0.76%)
+[9:45 AM New York | 5:45 PM your time] 🛑 SOLD INTC at $61.45 (hit stop) after 8 min, trade 2 of 3 today
+❌ LOSS: -6.7 SAR (-1.17%)
+Balance: 1,694 SAR | Since start: 25 wins, 87 losses, net -306.0 SAR
+[3:05 PM New York | 11:05 PM your time] ⏳ TXN: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $292.64 | Profit right now: +6.7 SAR (+1.18%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD TXN at $294.37 (end-of-day sale) after 344 min, trade 3 of 3 today
+✅ WIN: +10.1 SAR (+1.78%)
+Balance: 1,704 SAR | Since start: 26 wins, 87 losses, net -295.8 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Thu Dec 3
+Today: 3 trades, -2.8 SAR (-0.16%)
+Balance: 1,704 SAR | Since start: -295.8 SAR (-14.8%), 26 wins, 87 losses, net -295.8 SAR
+

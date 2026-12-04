@@ -1,0 +1,43 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Fri Dec 4 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.47% today ✅
+1. JNJ: buy above $268.62 (volume 7% of a normal day already)
+2. NFLX: buy above $60.36 (volume 6% of a normal day already)
+3. NOW: buy above $89.45 (volume 5% of a normal day already) 📰
+4. AAPL: buy above $350.69 (volume 5% of a normal day already)
+5. IBM: buy above $278.30 (volume 4% of a normal day already) 📰
+Up to 3 trades today, about 568 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT IBM (trade 1 of 3 today): 0.5440 shares at $278.44 (≈ 568 SAR)
+Stop $276.86 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.60% today ✅
+📰 News (last 24 hours):
+• IBM CEO Calls for Immediate Action on Post-Quantum Security
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:38 AM New York | 5:38 PM your time] ✅ BOUGHT JNJ (trade 2 of 3 today): 0.5631 shares at $268.98 (≈ 568 SAR)
+Stop $267.36 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.56% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:38 AM New York | 5:38 PM your time] ⚠️ IBM is close to the STOP: now $277.21, stop $276.86
+Loss right now: -3.7 SAR (-0.65%)
+[9:39 AM New York | 5:39 PM your time] 🛑 SOLD IBM at $276.15 (hit stop) after 2 min, trade 1 of 3 today
+❌ LOSS: -5.9 SAR (-1.03%)
+Balance: 1,698 SAR | Since start: 26 wins, 88 losses, net -301.7 SAR
+[9:53 AM New York | 5:53 PM your time] ⚠️ JNJ is close to the STOP: now $267.73, stop $267.36
+Loss right now: -3.8 SAR (-0.67%)
+[12:21 PM New York | 8:21 PM your time] 🛑 SOLD JNJ at $267.33 (hit stop) after 163 min, trade 2 of 3 today
+❌ LOSS: -4.7 SAR (-0.82%)
+Balance: 1,694 SAR | Since start: 26 wins, 89 losses, net -306.3 SAR
+[2:50 PM New York | 10:50 PM your time] 📊 End of day, Fri Dec 4
+Today: 2 trades, -10.5 SAR (-0.62%)
+Balance: 1,694 SAR | Since start: -306.3 SAR (-15.3%), 26 wins, 89 losses, net -306.3 SAR
+[2:50 PM New York | 10:50 PM your time] 📅 Weekly report
+This week: 10 trades, -26.3 SAR
+Since start:
+Trades: 115 | Winners: 26 (23%)
+Balance: 2,000 SAR → 1,694 SAR (-15.3%)
+Exits: {'stop': 74, 'time': 41}
+[2:50 PM New York | 10:50 PM your time] (Telegram failed: <urlopen error [Errno 104] Connection reset by peer>)
+

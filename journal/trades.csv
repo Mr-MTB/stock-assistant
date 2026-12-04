@@ -112,3 +112,5 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-12-03,MU,4,9:37 AM,9:38 AM,1,748.9680,742.2260,743.9550,,151.7200,-1.6829,-1.1092,loss,stop,-0.6300,yes,Goldman Sachs Upgrades Micron Technology to Buy From Neutral | Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking,0.0370,1.6193,2.6550
 2026-12-03,INTC,5,9:37 AM,9:45 AM,8,62.0500,61.4536,61.4800,,151.7200,-1.7753,-1.1701,loss,stop,-0.6300,yes,Intel in Preliminary Talks with Tesla for Custom AI Chip Manufacturing,0.0325,1.4584,1.0331
 2026-12-03,TXN,1,9:36 AM,3:20 PM,344,288.6160,294.3740,286.5400,,151.7200,2.7051,1.7829,win,time,-0.6828,yes,Goldman Sachs Upgrades Texas Instruments to Neutral From Sell,0.0974,1.0979,0.4741
+2026-12-04,IBM,5,9:37 AM,9:39 AM,2,278.4420,276.1500,276.8600,,151.4700,-1.5636,-1.0323,loss,stop,-0.6008,yes,IBM CEO Calls for Immediate Action on Post-Quantum Security,0.0420,1.0391,0.5967
+2026-12-04,JNJ,1,9:38 AM,12:21 PM,163,268.9760,267.3300,267.3575,,151.4700,-1.2440,-0.8213,loss,stop,-0.5602,no,,0.0729,0.9390,1.4168

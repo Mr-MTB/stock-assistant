@@ -157,3 +157,5 @@ date,time_ny,symbol,rank,taken,why_not,market_pct,rvol,range_pct,gap_pct,would_e
 2026-12-03,9:37 AM,INTC,5,yes,,-0.6300,0.0325,1.4584,1.0331,stop,-1.3539,loss
 2026-12-03,9:39 AM,CSCO,2,no,limit,-0.5231,0.0734,1.8089,4.7699,time,2.1117,win
 2026-12-03,9:43 AM,COST,3,no,limit,-0.5407,0.0372,1.2783,-0.4778,time,-0.6213,loss
+2026-12-04,9:37 AM,IBM,5,yes,,-0.6008,0.0420,1.0391,0.5967,stop,-1.0498,loss
+2026-12-04,9:38 AM,JNJ,1,yes,,-0.5602,0.0729,0.9390,1.4168,stop,-0.8205,loss

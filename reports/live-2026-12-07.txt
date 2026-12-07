@@ -1,0 +1,28 @@
+[12:30 PM New York | 8:30 PM your time] Run started at 12:30 PM New York (8:30 PM your time).
+[12:30 PM New York | 8:30 PM your time] 👀 Mon Dec 7 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -1.13% today ⛔ no new buys while it's down more than 1%
+1. COIN: buy above $92.64 (volume 8% of a normal day already) 📰
+2. NOW: buy above $86.48 (volume 7% of a normal day already)
+3. PFE: buy above $29.06 (volume 6% of a normal day already) 📰
+4. META: buy above $653.70 (volume 6% of a normal day already) 📰
+5. COST: buy above $1116.97 (volume 4% of a normal day already)
+Up to 3 trades today, about 565 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:30 PM New York | 8:30 PM your time] Started late, so breakouts before 12:29 PM New York are skipped.
+[12:43 PM New York | 8:43 PM your time] ⏸ META broke out at 8:43 PM (your time), but the S&P 500 is down 1.15% today, so no buy for now.
+[1:15 PM New York | 9:15 PM your time] ✅ BOUGHT META (trade 1 of 3 today): 0.2302 shares at $654.02 (≈ 565 SAR)
+Stop $645.71 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.99% today ✅
+📰 News (last 24 hours):
+• Meta to Launch Anti-Grooming Measures on Facebook and Instagram in the UK
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[3:05 PM New York | 11:05 PM your time] ⏳ META: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $651.25 | Loss right now: -3.6 SAR (-0.63%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD META at $651.21 (end-of-day sale) after 125 min, trade 1 of 3 today
+❌ LOSS: -3.6 SAR (-0.64%)
+Balance: 1,690 SAR | Since start: 26 wins, 90 losses, net -309.9 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Mon Dec 7
+Today: 1 trade, -3.6 SAR (-0.21%)
+Balance: 1,690 SAR | Since start: -309.9 SAR (-15.5%), 26 wins, 90 losses, net -309.9 SAR
+

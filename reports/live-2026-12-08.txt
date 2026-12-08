@@ -1,0 +1,52 @@
+[12:08 PM New York | 8:08 PM your time] Run started at 12:08 PM New York (8:08 PM your time).
+[12:08 PM New York | 8:08 PM your time] 👀 Tue Dec 8 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.15% today ✅
+1. NOW: buy above $84.83 (volume 11% of a normal day already) 📰
+2. JNJ: buy above $269.01 (volume 6% of a normal day already) 📰
+3. QCOM: buy above $157.90 (volume 5% of a normal day already) 📰
+4. ORCL: buy above $97.78 (volume 5% of a normal day already) 📰
+5. AAPL: buy above $351.83 (volume 4% of a normal day already) 📰
+Up to 3 trades today, about 563 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:08 PM New York | 8:08 PM your time] Started late, so breakouts before 12:07 PM New York are skipped.
+[12:08 PM New York | 8:08 PM your time] ✅ BOUGHT JNJ (trade 1 of 3 today): 0.5573 shares at $269.57 (≈ 563 SAR)
+Stop $267.11 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.16% today ✅
+📰 News (last 24 hours):
+• Johnson & Johnson Hosts Enterprise Business Review and Provides Long-Term Growth Outlook
+• Johnson & Johnson Innovation – JJDC, Inc. Co-Leads $95 Million Series B Financing for Georgiamune
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:12 PM New York | 8:12 PM your time] ✅ BOUGHT AAPL (trade 2 of 3 today): 0.4268 shares at $351.95 (≈ 563 SAR)
+Stop $350.00 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.18% today ✅
+📰 News (last 24 hours):
+• Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment
+• Apple Releases Release Candidate Versions for iOS 27.3 and Related Software
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:41 PM New York | 8:41 PM your time] ✅ BOUGHT NOW (trade 3 of 3 today): 1.7684 shares at $84.95 (≈ 563 SAR)
+Stop $84.14 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.19% today ✅
+📰 News (last 24 hours):
+• ServiceNow Commits $3 Million to Expand City Year's Service-to-Career Pathways
+• BayOne Solutions Selects Flow by ServiceNow to Automate Employee Service Requests
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[3:05 PM New York | 11:05 PM your time] ⏳ JNJ: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $268.92 | Loss right now: -2.5 SAR (-0.45%)
+[3:05 PM New York | 11:05 PM your time] ⏳ AAPL: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $352.57 | Loss right now: -0.2 SAR (-0.03%)
+[3:05 PM New York | 11:05 PM your time] ⏳ NOW: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $85.21 | Profit right now: +0.6 SAR (+0.10%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD JNJ at $268.18 (end-of-day sale) after 192 min, trade 1 of 3 today
+❌ LOSS: -4.1 SAR (-0.72%)
+Balance: 1,686 SAR | Since start: 26 wins, 91 losses, net -314.0 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD AAPL at $352.92 (end-of-day sale) after 188 min, trade 2 of 3 today
+✅ WIN: +0.4 SAR (+0.06%)
+Balance: 1,686 SAR | Since start: 27 wins, 91 losses, net -313.6 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD NOW at $85.53 (end-of-day sale) after 159 min, trade 3 of 3 today
+✅ WIN: +2.7 SAR (+0.48%)
+Balance: 1,689 SAR | Since start: 28 wins, 91 losses, net -310.9 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Tue Dec 8
+Today: 3 trades, -1.0 SAR (-0.06%)
+Balance: 1,689 SAR | Since start: -310.9 SAR (-15.5%), 28 wins, 91 losses, net -310.9 SAR
+

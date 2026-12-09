@@ -1,0 +1,30 @@
+[2:24 PM New York | 10:24 PM your time] Run started at 2:24 PM New York (10:24 PM your time).
+[2:24 PM New York | 10:24 PM your time] 👀 Wed Dec 9 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.94% today ✅
+1. SHOP: buy above $151.79 (volume 6% of a normal day already) 📰
+2. AMD: buy above $426.62 (volume 5% of a normal day already) 📰
+3. HON: buy above $232.97 (volume 4% of a normal day already) 📰
+4. GOOGL: buy above $285.10 (volume 3% of a normal day already)
+5. WFC: buy above $80.62 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 563 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[2:24 PM New York | 10:24 PM your time] Started late, so breakouts before 2:23 PM New York are skipped.
+[2:24 PM New York | 10:24 PM your time] ✅ BOUGHT AMD (trade 1 of 3 today): 0.3513 shares at $427.40 (≈ 563 SAR)
+Stop $420.70 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.97% today ✅
+📰 News (last 24 hours):
+• AMD Announces Executive Appointments and Organizational Changes
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[3:05 PM New York | 11:05 PM your time] ⏳ AMD: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $430.48 | Profit right now: +2.9 SAR (+0.51%)
+[3:19 PM New York | 11:19 PM your time] ⚠️ AMD is close to the STOP: now $422.02, stop $420.70
+Loss right now: -8.3 SAR (-1.47%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD AMD at $421.16 (end-of-day sale) after 56 min, trade 1 of 3 today
+❌ LOSS: -9.4 SAR (-1.67%)
+Balance: 1,680 SAR | Since start: 28 wins, 92 losses, net -320.3 SAR
+[3:20 PM New York | 11:20 PM your time] (Telegram failed: <urlopen error [Errno 104] Connection reset by peer>)
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Wed Dec 9
+Today: 1 trade, -9.4 SAR (-0.56%)
+Balance: 1,680 SAR | Since start: -320.3 SAR (-16.0%), 28 wins, 92 losses, net -320.3 SAR
+

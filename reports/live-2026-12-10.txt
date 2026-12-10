@@ -1,0 +1,51 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Thu Dec 10 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.53% today ✅
+1. MCD: buy above $282.36 (volume 7% of a normal day already)
+2. PLTR: buy above $190.08 (volume 6% of a normal day already) 📰
+3. UBER: buy above $61.83 (volume 4% of a normal day already) 📰
+4. TSLA: buy above $351.71 (volume 3% of a normal day already) 📰
+5. META: buy above $662.97 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 560 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT UBER (trade 1 of 3 today): 2.4036 shares at $62.11 (≈ 560 SAR)
+Stop $61.34 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.44% today ✅
+📰 News (last 24 hours):
+• Electrify America Launches 'Charge with Uber' Program
+• Uber Launches Reusable Line of Credit for Eligible US Drivers and Couriers
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT TSLA (trade 2 of 3 today): 0.4231 shares at $352.85 (≈ 560 SAR)
+Stop $350.30 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.27% today ✅
+📰 News (last 24 hours):
+• German Transport Minister Signals Potential EU Approval for Tesla's Full Self-Driving System
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT META (trade 3 of 3 today): 0.2243 shares at $665.65 (≈ 560 SAR)
+Stop $658.80 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.27% today ✅
+📰 News (last 24 hours):
+• EU Top Court Rejects Meta's Appeals Over Information Requests in Facebook Investigations
+• UK Competition Authority Investigates Meta Over WhatsApp AI Agent Access
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:59 AM New York | 5:59 PM your time] ⚠️ UBER is close to the STOP: now $61.52, stop $61.34
+Loss right now: -6.5 SAR (-1.16%)
+[10:06 AM New York | 6:06 PM your time] 🛑 SOLD UBER at $61.34 (hit stop) after 30 min, trade 1 of 3 today
+❌ LOSS: -8.1 SAR (-1.45%)
+Balance: 1,672 SAR | Since start: 28 wins, 93 losses, net -328.4 SAR
+[10:18 AM New York | 6:18 PM your time] ⚠️ META is close to the STOP: now $660.48, stop $658.80
+Loss right now: -5.5 SAR (-0.99%)
+[10:24 AM New York | 6:24 PM your time] 🛑 SOLD META at $658.39 (hit stop) after 47 min, trade 2 of 3 today
+❌ LOSS: -7.3 SAR (-1.30%)
+Balance: 1,664 SAR | Since start: 28 wins, 94 losses, net -335.7 SAR
+[11:36 AM New York | 7:36 PM your time] ⚠️ TSLA is close to the STOP: now $350.92, stop $350.30
+Loss right now: -4.2 SAR (-0.76%)
+[12:12 PM New York | 8:12 PM your time] 🛑 SOLD TSLA at $350.17 (hit stop) after 156 min, trade 3 of 3 today
+❌ LOSS: -5.4 SAR (-0.97%)
+Balance: 1,659 SAR | Since start: 28 wins, 95 losses, net -341.1 SAR
+[1:39 PM New York | 9:39 PM your time] ⏸ MCD broke out at 9:39 PM (your time), but the S&P 500 is down 2.61% today, so no buy for now.
+[2:50 PM New York | 10:50 PM your time] 📊 End of day, Thu Dec 10
+Today: 3 trades, -20.8 SAR (-1.24%)
+Balance: 1,659 SAR | Since start: -341.1 SAR (-17.1%), 28 wins, 95 losses, net -341.1 SAR
+

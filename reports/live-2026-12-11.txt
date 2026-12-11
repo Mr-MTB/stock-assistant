@@ -1,0 +1,57 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Fri Dec 11 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.21% today ✅
+1. IBM: buy above $282.74 (volume 9% of a normal day already) 📰
+2. AVGO: buy above $337.84 (volume 7% of a normal day already) 📰
+3. AAPL: buy above $342.10 (volume 6% of a normal day already) 📰
+4. WMT: buy above $125.20 (volume 5% of a normal day already) 📰
+5. UBER: buy above $61.20 (volume 4% of a normal day already) 📰
+Up to 3 trades today, about 553 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT AAPL (trade 1 of 3 today): 0.4309 shares at $342.19 (≈ 553 SAR)
+Stop $341.21 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.26% today ✅
+📰 News (last 24 hours):
+• Apple Pay Support Returns to Walmart App and Website
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT WMT (trade 2 of 3 today): 1.1750 shares at $125.48 (≈ 553 SAR)
+Stop $124.79 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.18% today ✅
+📰 News (last 24 hours):
+• Lowe's and Walmart Announce Partnership for Appliance Sales
+• Walmart Restores Apple Pay Support to App and Website
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ⚠️ AAPL is close to the STOP: now $341.30, stop $341.21
+Loss right now: -2.6 SAR (-0.47%)
+[9:37 AM New York | 5:37 PM your time] 🛑 SOLD AAPL at $340.90 (hit stop) after 2 min, trade 1 of 3 today
+❌ LOSS: -3.2 SAR (-0.59%)
+Balance: 1,656 SAR | Since start: 28 wins, 96 losses, net -344.4 SAR
+[10:32 AM New York | 6:32 PM your time] ✅ BOUGHT AVGO (trade 3 of 3 today): 0.4345 shares at $339.30 (≈ 553 SAR)
+Stop $333.84 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.50% today ✅
+📰 News (last 24 hours):
+• Broadcom Reports October-Quarter Financial Results and Raises AI Revenue Guidance
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:46 AM New York | 6:46 PM your time] ⚠️ WMT is close to the STOP: now $124.93, stop $124.79
+Loss right now: -3.6 SAR (-0.65%)
+[3:05 PM New York | 11:05 PM your time] ⏳ WMT: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $124.85 | Loss right now: -3.9 SAR (-0.71%)
+[3:05 PM New York | 11:05 PM your time] ⏳ AVGO: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $348.85 | Profit right now: +14.4 SAR (+2.60%)
+[3:11 PM New York | 11:11 PM your time] 🛑 SOLD WMT at $124.77 (hit stop) after 335 min, trade 2 of 3 today
+❌ LOSS: -4.3 SAR (-0.78%)
+Balance: 1,651 SAR | Since start: 28 wins, 97 losses, net -348.7 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD AVGO at $347.38 (end-of-day sale) after 288 min, trade 3 of 3 today
+✅ WIN: +12.0 SAR (+2.17%)
+Balance: 1,663 SAR | Since start: 29 wins, 97 losses, net -336.7 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Fri Dec 11
+Today: 3 trades, +4.4 SAR (+0.27%)
+Balance: 1,663 SAR | Since start: -336.7 SAR (-16.8%), 29 wins, 97 losses, net -336.7 SAR
+[3:20 PM New York | 11:20 PM your time] 📅 Weekly report
+This week: 11 trades, -30.4 SAR
+Since start:
+Trades: 126 | Winners: 29 (23%)
+Balance: 2,000 SAR → 1,663 SAR (-16.8%)
+Exits: {'stop': 79, 'time': 47}
+

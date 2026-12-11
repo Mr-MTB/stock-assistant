@@ -170,3 +170,6 @@ date,time_ny,symbol,rank,taken,why_not,market_pct,rvol,range_pct,gap_pct,would_e
 2026-12-10,9:37 AM,META,5,yes,,-0.2657,0.0314,1.2644,0.6328,stop,-1.2261,loss
 2026-12-10,9:43 AM,PLTR,2,no,limit,0.0442,0.0558,1.7675,-0.7776,stop,-1.6941,loss
 2026-12-10,1:39 PM,MCD,1,no,market,-2.6111,0.0707,0.3825,-0.2657,time,-0.0837,loss
+2026-12-11,9:36 AM,AAPL,3,yes,,0.2616,0.0551,0.5235,-0.0864,stop,-0.5884,loss
+2026-12-11,9:37 AM,WMT,4,yes,,0.1763,0.0519,0.6553,0.1685,stop,-0.9180,loss
+2026-12-11,10:32 AM,AVGO,2,yes,,0.4961,0.0685,2.3844,2.2221,time,1.9542,win

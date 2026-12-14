@@ -2,7 +2,7 @@
   "start_usd": 533.33,
   "balance_usd": 443.54,
   "paused": false,
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-14",
   "trades": [
     {
       "date": "2026-10-05",
@@ -1393,63 +1393,8 @@
   ],
   "open": [],
   "day": {
-    "date": "2026-12-11",
-    "start_usd": 442.36,
-    "done": true,
-    "spy_prev": 703.47,
-    "candidates": 5,
-    "announced": true,
-    "scanning": true,
-    "signals": [
-      {
-        "time_ny": "9:36 AM",
-        "bar_t": "2026-12-11T09:35:00-05:00",
-        "symbol": "AAPL",
-        "rank": 3,
-        "taken": "yes",
-        "why_not": "",
-        "market_pct": 0.26156054984576294,
-        "rvol": 0.05505679865183195,
-        "range_pct": 0.5234836521027141,
-        "gap_pct": -0.08642409327941358,
-        "stop": 341.20500000000004,
-        "would_exit": "stop",
-        "would_pnl_pct": -0.5883825247111371,
-        "would_result": "loss"
-      },
-      {
-        "time_ny": "9:37 AM",
-        "bar_t": "2026-12-11T09:36:00-05:00",
-        "symbol": "WMT",
-        "rank": 4,
-        "taken": "yes",
-        "why_not": "",
-        "market_pct": 0.1762690662004074,
-        "rvol": 0.05194721021662132,
-        "range_pct": 0.6553446553446612,
-        "gap_pct": 0.16849875631870237,
-        "stop": 124.78999999999999,
-        "would_exit": "stop",
-        "would_pnl_pct": -0.9179885714329955,
-        "would_result": "loss"
-      },
-      {
-        "time_ny": "10:32 AM",
-        "bar_t": "2026-12-11T10:31:00-05:00",
-        "symbol": "AVGO",
-        "rank": 2,
-        "taken": "yes",
-        "why_not": "",
-        "market_pct": 0.49611212987050735,
-        "rvol": 0.06845089597466096,
-        "range_pct": 2.384429674227296,
-        "gap_pct": 2.2220844825983077,
-        "stop": 333.84,
-        "would_exit": "time",
-        "would_pnl_pct": 1.9541530047993205,
-        "would_result": "win"
-      }
-    ],
-    "journaled": true
+    "date": "2026-12-14",
+    "start_usd": 443.54,
+    "done": true
   }
 }

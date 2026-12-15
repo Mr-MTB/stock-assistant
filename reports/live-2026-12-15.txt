@@ -1,0 +1,50 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Tue Dec 15 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.43% today ✅
+1. TSLA: buy above $377.04 (volume 9% of a normal day already) 📰
+2. MU: buy above $775.20 (volume 6% of a normal day already) 📰
+3. AVGO: buy above $359.05 (volume 5% of a normal day already) 📰
+4. BAC: buy above $44.34 (volume 4% of a normal day already) 📰
+5. INTC: buy above $53.48 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 554 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT TSLA (trade 1 of 3 today): 0.3907 shares at $378.36 (≈ 554 SAR)
+Stop $373.36 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.45% today ✅
+📰 News (last 24 hours):
+• Tesla Assisted Driving Receives EU-Wide Approval
+• Tesla Ranked First in Consumer Reports 10-Year Maintenance Cost Study
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:00 AM New York | 6:00 PM your time] ⚠️ TSLA is close to the STOP: now $374.34, stop $373.36
+Loss right now: -7.0 SAR (-1.27%)
+[10:12 AM New York | 6:12 PM your time] 🛑 SOLD TSLA at $373.15 (hit stop) after 35 min, trade 1 of 3 today
+❌ LOSS: -8.8 SAR (-1.58%)
+Balance: 1,654 SAR | Since start: 29 wins, 98 losses, net -345.5 SAR
+[11:12 AM New York | 7:12 PM your time] ✅ BOUGHT MU (trade 2 of 3 today): 0.1906 shares at $775.76 (≈ 554 SAR)
+Stop $766.60 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.21% today ✅
+📰 News (last 24 hours):
+• Micron Technology Officer Proposes Sale of Common Stock
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[11:35 AM New York | 7:35 PM your time] ⚠️ MU is close to the STOP: now $768.59, stop $766.60
+Loss right now: -6.3 SAR (-1.13%)
+[12:04 PM New York | 8:04 PM your time] 🛑 SOLD MU at $766.42 (hit stop) after 52 min, trade 2 of 3 today
+❌ LOSS: -7.8 SAR (-1.41%)
+Balance: 1,647 SAR | Since start: 29 wins, 99 losses, net -353.3 SAR
+[2:11 PM New York | 10:11 PM your time] ✅ BOUGHT BAC (trade 3 of 3 today): 3.3312 shares at $44.38 (≈ 554 SAR)
+Stop $44.21 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.67% today ✅
+📰 News (last 24 hours):
+• Bank of America Releases 2026 Global Equity Volatility Insights
+• Bank of America Survey Shows Continued Investor Optimism Despite Market Volatility
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[3:05 PM New York | 11:05 PM your time] ⏳ BAC: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $44.50 | Profit right now: +0.3 SAR (+0.06%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD BAC at $44.46 (end-of-day sale) after 69 min, trade 3 of 3 today
+❌ LOSS: -0.2 SAR (-0.03%)
+Balance: 1,647 SAR | Since start: 29 wins, 100 losses, net -353.5 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Tue Dec 15
+Today: 3 trades, -16.8 SAR (-1.01%)
+Balance: 1,647 SAR | Since start: -353.5 SAR (-17.7%), 29 wins, 100 losses, net -353.5 SAR
+

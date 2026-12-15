@@ -1,8 +1,8 @@
 {
   "start_usd": 533.33,
-  "balance_usd": 443.54,
+  "balance_usd": 439.07,
   "paused": false,
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "trades": [
     {
       "date": "2026-10-05",
@@ -1389,12 +1389,100 @@
       "minutes": 288,
       "pnl_usd": 3.2,
       "balance_usd": 443.54
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "TSLA",
+      "entry": 378.356,
+      "exit": 373.15,
+      "qty": 0.390743109,
+      "exit_reason": "stop",
+      "minutes": 35,
+      "pnl_usd": -2.34,
+      "balance_usd": 441.2
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "MU",
+      "entry": 775.76,
+      "exit": 766.422,
+      "qty": 0.190574404,
+      "exit_reason": "stop",
+      "minutes": 52,
+      "pnl_usd": -2.09,
+      "balance_usd": 439.11
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "BAC",
+      "entry": 44.38,
+      "exit": 44.46,
+      "qty": 3.331230283,
+      "exit_reason": "time",
+      "minutes": 69,
+      "pnl_usd": -0.04,
+      "balance_usd": 439.07
     }
   ],
   "open": [],
   "day": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "start_usd": 443.54,
-    "done": true
+    "done": true,
+    "spy_prev": 697.4,
+    "candidates": 5,
+    "announced": true,
+    "scanning": true,
+    "signals": [
+      {
+        "time_ny": "9:37 AM",
+        "bar_t": "2026-12-15T09:36:00-05:00",
+        "symbol": "TSLA",
+        "rank": 1,
+        "taken": "yes",
+        "why_not": "",
+        "market_pct": 0.45024376254660936,
+        "rvol": 0.09380087080938485,
+        "range_pct": 1.9724500187597187,
+        "gap_pct": 3.697469716619284,
+        "stop": 373.36,
+        "would_exit": "stop",
+        "would_pnl_pct": -1.6702566789626276,
+        "would_result": "loss"
+      },
+      {
+        "time_ny": "11:12 AM",
+        "bar_t": "2026-12-15T11:11:00-05:00",
+        "symbol": "MU",
+        "rank": 2,
+        "taken": "yes",
+        "why_not": "",
+        "market_pct": -0.20934901061082645,
+        "rvol": 0.05738521558576284,
+        "range_pct": 2.2267573696145204,
+        "gap_pct": 2.464246127227021,
+        "stop": 766.6025,
+        "would_exit": "stop",
+        "would_pnl_pct": -1.5412451344977829,
+        "would_result": "loss"
+      },
+      {
+        "time_ny": "2:11 PM",
+        "bar_t": "2026-12-15T14:10:00-05:00",
+        "symbol": "BAC",
+        "rank": 4,
+        "taken": "yes",
+        "why_not": "",
+        "market_pct": -0.6739317464869443,
+        "rvol": 0.04465465154422047,
+        "range_pct": 0.6101005536097526,
+        "gap_pct": -0.2372881355932166,
+        "stop": 44.21,
+        "would_exit": "time",
+        "would_pnl_pct": -0.12993268548823883,
+        "would_result": "loss"
+      }
+    ],
+    "journaled": true
   }
 }

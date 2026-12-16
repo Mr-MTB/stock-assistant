@@ -1,0 +1,52 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Wed Dec 16 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.43% today ✅
+1. SHOP: buy above $169.39 (volume 11% of a normal day already)
+2. QCOM: buy above $152.98 (volume 8% of a normal day already) 📰
+3. META: buy above $668.11 (volume 6% of a normal day already) 📰
+4. MSFT: buy above $425.60 (volume 6% of a normal day already) 📰
+5. MS: buy above $160.42 (volume 5% of a normal day already) 📰
+Up to 3 trades today, about 549 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:38 AM New York | 5:38 PM your time] ✅ BOUGHT META (trade 1 of 3 today): 0.2186 shares at $669.61 (≈ 549 SAR)
+Stop $665.37 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.36% today ✅
+📰 News (last 24 hours):
+• Meta Platforms Launches Muse AI in India
+• Nvidia Grants Meta 90-Day Payment Terms for AI Chips
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:51 AM New York | 5:51 PM your time] ⚠️ META is close to the STOP: now $665.46, stop $665.37
+Loss right now: -4.6 SAR (-0.83%)
+[9:51 AM New York | 5:51 PM your time] 🛑 SOLD META at $664.45 (hit stop) after 13 min, trade 1 of 3 today
+❌ LOSS: -5.4 SAR (-0.98%)
+Balance: 1,641 SAR | Since start: 29 wins, 101 losses, net -358.9 SAR
+[10:10 AM New York | 6:10 PM your time] ✅ BOUGHT QCOM (trade 2 of 3 today): 0.9557 shares at $153.13 (≈ 549 SAR)
+Stop $151.80 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.43% today ✅
+📰 News (last 24 hours):
+• Qualcomm Completes Acquisition of aiMotive
+• Sabi Collaborates with Qualcomm Technologies on Brain-Computer Interface Wearable
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:10 AM New York | 6:10 PM your time] (Telegram failed: <urlopen error [Errno 104] Connection reset by peer>)
+[10:13 AM New York | 6:13 PM your time] ⚠️ QCOM is close to the STOP: now $152.11, stop $151.80
+Loss right now: -4.8 SAR (-0.87%)
+[11:26 AM New York | 7:26 PM your time] 🛑 SOLD QCOM at $151.90 (hit stop) after 76 min, trade 2 of 3 today
+❌ LOSS: -5.5 SAR (-1.01%)
+Balance: 1,636 SAR | Since start: 29 wins, 102 losses, net -364.4 SAR
+[12:45 PM New York | 8:45 PM your time] ✅ BOUGHT MSFT (trade 3 of 3 today): 0.3435 shares at $426.05 (≈ 549 SAR)
+Stop $423.53 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.79% today ✅
+📰 News (last 24 hours):
+• Microsoft Discloses Security Incidents Involving Azure AI Agents
+• Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[1:02 PM New York | 9:02 PM your time] ⚠️ MSFT is close to the STOP: now $424.12, stop $423.53
+Loss right now: -3.6 SAR (-0.66%)
+[1:20 PM New York | 9:20 PM your time] 🛑 SOLD MSFT at $423.37 (hit stop) after 35 min, trade 3 of 3 today
+❌ LOSS: -4.6 SAR (-0.84%)
+Balance: 1,631 SAR | Since start: 29 wins, 103 losses, net -369.0 SAR
+[2:50 PM New York | 10:50 PM your time] 📊 End of day, Wed Dec 16
+Today: 3 trades, -15.6 SAR (-0.95%)
+Balance: 1,631 SAR | Since start: -369.0 SAR (-18.5%), 29 wins, 103 losses, net -369.0 SAR
+

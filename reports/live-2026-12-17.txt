@@ -1,0 +1,53 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Thu Dec 17 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +1.48% today ✅
+1. BA: buy above $151.48 (volume 7% of a normal day already)
+2. AMD: buy above $482.72 (volume 5% of a normal day already) 📰
+3. MSFT: buy above $436.02 (volume 5% of a normal day already) 📰
+4. MRK: buy above $139.69 (volume 4% of a normal day already) 📰
+5. SBUX: buy above $102.25 (volume 4% of a normal day already) 📰
+Up to 3 trades today, about 544 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT AMD (trade 1 of 3 today): 0.2998 shares at $483.54 (≈ 544 SAR)
+Stop $477.49 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +1.52% today ✅
+📰 News (last 24 hours):
+• AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China
+• Deloitte and AMD Announce Strategic Relationship
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:38 AM New York | 5:38 PM your time] ✅ BOUGHT BA (trade 2 of 3 today): 0.9551 shares at $151.77 (≈ 544 SAR)
+Stop $150.83 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +1.56% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:41 AM New York | 5:41 PM your time] ⚠️ AMD is close to the STOP: now $478.64, stop $477.49
+Loss right now: -6.6 SAR (-1.22%)
+[9:43 AM New York | 5:43 PM your time] ✅ BOUGHT MSFT (trade 3 of 3 today): 0.3321 shares at $436.44 (≈ 544 SAR)
+Stop $433.75 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +1.78% today ✅
+📰 News (last 24 hours):
+• Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit
+• Microsoft Discloses Security Incidents Involving Azure AI Agents
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:57 AM New York | 5:57 PM your time] ⚠️ MSFT is close to the STOP: now $434.24, stop $433.75
+Loss right now: -3.9 SAR (-0.71%)
+[3:05 PM New York | 11:05 PM your time] ⏳ AMD: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $502.79 | Profit right now: +20.5 SAR (+3.77%)
+[3:05 PM New York | 11:05 PM your time] ⏳ BA: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $152.32 | Profit right now: +0.8 SAR (+0.15%)
+[3:05 PM New York | 11:05 PM your time] ⏳ MSFT: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $441.49 | Profit right now: +5.1 SAR (+0.95%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD AMD at $503.74 (end-of-day sale) after 343 min, trade 1 of 3 today
+✅ WIN: +21.5 SAR (+3.96%)
+Balance: 1,652 SAR | Since start: 30 wins, 103 losses, net -347.5 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD BA at $152.69 (end-of-day sale) after 342 min, trade 2 of 3 today
+✅ WIN: +2.2 SAR (+0.40%)
+Balance: 1,655 SAR | Since start: 31 wins, 103 losses, net -345.3 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD MSFT at $440.36 (end-of-day sale) after 337 min, trade 3 of 3 today
+✅ WIN: +3.7 SAR (+0.69%)
+Balance: 1,658 SAR | Since start: 32 wins, 103 losses, net -341.6 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Thu Dec 17
+Today: 3 trades, +27.5 SAR (+1.68%)
+Balance: 1,658 SAR | Since start: -341.6 SAR (-17.1%), 32 wins, 103 losses, net -341.6 SAR
+

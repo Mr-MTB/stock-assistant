@@ -134,3 +134,6 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-12-17,AMD,2,9:37 AM,3:20 PM,343,483.5440,503.7360,477.4850,,144.9600,5.7425,3.9615,win,time,1.5184,yes,AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China | Deloitte and AMD Announce Strategic Relationship,0.0530,2.1690,4.2011
 2026-12-17,BA,1,9:38 AM,3:20 PM,342,151.7680,152.6920,150.8325,,144.9600,0.5772,0.3982,win,time,1.5644,no,,0.0694,0.8582,-0.1462
 2026-12-17,MSFT,3,9:43 AM,3:20 PM,337,436.4400,440.3620,433.7450,,144.9600,0.9969,0.6877,win,time,1.7785,yes,Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit | Microsoft Discloses Security Incidents Involving Azure AI Agents,0.0457,1.0472,2.3314
+2026-12-18,PYPL,2,9:37 AM,9:40 AM,3,54.5000,54.3200,54.3550,,147.4000,-0.7959,-0.5399,loss,stop,-0.3359,yes,BMO Capital Adjusts Price Target on PayPal Holdings to $56 From $59,0.0970,0.4230,0.1106
+2026-12-18,PLTR,4,9:36 AM,3:20 PM,344,197.4640,203.6520,195.8625,,147.4000,4.3047,2.9204,win,time,-0.4005,no,,0.0308,1.3226,0.4570
+2026-12-18,PEP,1,9:37 AM,3:20 PM,343,138.3160,138.8500,137.7350,,147.4000,0.2589,0.1757,win,time,-0.3359,yes,Activist Investor Elliott Investment Management Increases Pressure on PepsiCo | Polenergia Subsidiary Signs Long-Term Energy Agreement with Żabka Polska,0.1099,0.6586,0.7765

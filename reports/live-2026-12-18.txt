@@ -1,0 +1,52 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Fri Dec 18 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.43% today ✅
+1. PEP: buy above $138.19 (volume 11% of a normal day already) 📰
+2. PYPL: buy above $54.47 (volume 10% of a normal day already) 📰
+3. WFC: buy above $78.04 (volume 3% of a normal day already) 📰
+4. PLTR: buy above $197.16 (volume 3% of a normal day already)
+5. NOW: buy above $79.74 (volume 3% of a normal day already) 📰
+Up to 3 trades today, about 553 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT PLTR (trade 1 of 3 today): 0.7465 shares at $197.46 (≈ 553 SAR)
+Stop $195.86 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.40% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT PEP (trade 2 of 3 today): 1.0657 shares at $138.32 (≈ 553 SAR)
+Stop $137.74 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.34% today ✅
+📰 News (last 24 hours):
+• Activist Investor Elliott Investment Management Increases Pressure on PepsiCo
+• Polenergia Subsidiary Signs Long-Term Energy Agreement with Żabka Polska
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT PYPL (trade 3 of 3 today): 2.7046 shares at $54.50 (≈ 553 SAR)
+Stop $54.36 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.34% today ✅
+📰 News (last 24 hours):
+• BMO Capital Adjusts Price Target on PayPal Holdings to $56 From $59
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:40 AM New York | 5:40 PM your time] 🛑 SOLD PYPL at $54.32 (hit stop) after 3 min, trade 1 of 3 today
+❌ LOSS: -3.0 SAR (-0.54%)
+Balance: 1,655 SAR | Since start: 32 wins, 104 losses, net -344.6 SAR
+[3:05 PM New York | 11:05 PM your time] ⏳ PLTR: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $203.79 | Profit right now: +16.5 SAR (+2.99%)
+[3:05 PM New York | 11:05 PM your time] ⏳ PEP: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $139.22 | Profit right now: +2.4 SAR (+0.44%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD PLTR at $203.65 (end-of-day sale) after 344 min, trade 2 of 3 today
+✅ WIN: +16.1 SAR (+2.92%)
+Balance: 1,672 SAR | Since start: 33 wins, 104 losses, net -328.5 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD PEP at $138.85 (end-of-day sale) after 343 min, trade 3 of 3 today
+✅ WIN: +1.0 SAR (+0.18%)
+Balance: 1,672 SAR | Since start: 34 wins, 104 losses, net -327.5 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Fri Dec 18
+Today: 3 trades, +14.1 SAR (+0.85%)
+Balance: 1,672 SAR | Since start: -327.5 SAR (-16.4%), 34 wins, 104 losses, net -327.5 SAR
+[3:20 PM New York | 11:20 PM your time] 📅 Weekly report
+This week: 12 trades, +9.2 SAR
+Since start:
+Trades: 138 | Winners: 34 (25%)
+Balance: 2,000 SAR → 1,672 SAR (-16.4%)
+Exits: {'stop': 85, 'time': 53}
+

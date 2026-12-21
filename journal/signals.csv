@@ -189,3 +189,5 @@ date,time_ny,symbol,rank,taken,why_not,market_pct,rvol,range_pct,gap_pct,would_e
 2026-12-18,9:37 AM,PYPL,2,yes,,-0.3359,0.0970,0.4230,0.1106,stop,-0.5754,loss
 2026-12-18,9:37 AM,NOW,5,no,limit,-0.3359,0.0253,0.8784,0.1453,stop,-0.8599,loss
 2026-12-18,9:39 AM,WFC,3,no,limit,-0.2587,0.0317,0.5449,0.8576,time,0.2706,win
+2026-12-21,9:36 AM,PLTR,2,yes,,0.6806,0.0752,1.2718,1.2114,stop,-1.2337,loss
+2026-12-21,9:41 AM,AAPL,3,yes,,0.5252,0.0638,1.2263,-0.4468,time,-0.0050,loss

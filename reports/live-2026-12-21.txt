@@ -1,0 +1,38 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Mon Dec 21 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): +0.74% today ✅
+1. GOOGL: buy above $296.65 (volume 13% of a normal day already)
+2. PLTR: buy above $208.40 (volume 8% of a normal day already) 📰
+3. AAPL: buy above $340.51 (volume 6% of a normal day already)
+4. AVGO: buy above $402.89 (volume 5% of a normal day already) 📰
+5. TSLA: buy above $406.02 (volume 5% of a normal day already) 📰
+Up to 3 trades today, about 558 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT PLTR (trade 1 of 3 today): 0.7103 shares at $209.28 (≈ 557 SAR)
+Stop $207.07 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.68% today ✅
+📰 News (last 24 hours):
+• Palantir CEO Alex Karp Discusses Strategy to Shorten Customer Contract Terms
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:41 AM New York | 5:41 PM your time] ✅ BOUGHT AAPL (trade 2 of 3 today): 0.4365 shares at $340.57 (≈ 557 SAR)
+Stop $338.42 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.53% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:56 AM New York | 5:56 PM your time] ⚠️ PLTR is close to the STOP: now $207.60, stop $207.07
+Loss right now: -5.6 SAR (-1.01%)
+[10:02 AM New York | 6:02 PM your time] 🛑 SOLD PLTR at $206.85 (hit stop) after 27 min, trade 1 of 3 today
+❌ LOSS: -7.7 SAR (-1.37%)
+Balance: 1,665 SAR | Since start: 34 wins, 105 losses, net -335.1 SAR
+[11:53 AM New York | 7:53 PM your time] ⚠️ AAPL is close to the STOP: now $338.94, stop $338.42
+Loss right now: -3.8 SAR (-0.69%)
+[3:05 PM New York | 11:05 PM your time] ⏳ AAPL: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $341.54 | Profit right now: +0.4 SAR (+0.07%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD AAPL at $341.58 (end-of-day sale) after 339 min, trade 2 of 3 today
+✅ WIN: +0.5 SAR (+0.09%)
+Balance: 1,665 SAR | Since start: 35 wins, 105 losses, net -334.6 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Mon Dec 21
+Today: 2 trades, -7.2 SAR (-0.43%)
+Balance: 1,665 SAR | Since start: -334.7 SAR (-16.7%), 35 wins, 105 losses, net -334.6 SAR
+

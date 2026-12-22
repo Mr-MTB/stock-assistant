@@ -1,0 +1,39 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Tue Dec 22 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.61% today ✅
+1. AMZN: buy above $271.55 (volume 4% of a normal day already) 📰
+2. SHOP: buy above $174.26 (volume 4% of a normal day already) 📰
+3. COST: buy above $1049.03 (volume 3% of a normal day already) 📰
+4. PG: buy above $175.01 (volume 2% of a normal day already) 📰
+5. PFE: buy above $26.42 (volume 2% of a normal day already) 📰
+Up to 3 trades today, about 555 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:46 AM New York | 5:46 PM your time] ✅ BOUGHT SHOP (trade 1 of 3 today): 0.8477 shares at $174.62 (≈ 555 SAR)
+Stop $172.76 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.57% today ✅
+📰 News (last 24 hours):
+• Shopify Unveils AI-Powered Platform "Shell"
+• Shopify Participates in OpenAI's New 'Voyager' AI Testing Program
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:18 AM New York | 6:18 PM your time] ✅ BOUGHT AMZN (trade 2 of 3 today): 0.5445 shares at $271.83 (≈ 555 SAR)
+Stop $270.75 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.46% today ✅
+📰 News (last 24 hours):
+• Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit
+• NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:59 AM New York | 6:59 PM your time] ⚠️ AMZN is close to the STOP: now $270.98, stop $270.75
+Loss right now: -2.9 SAR (-0.52%)
+[11:37 AM New York | 7:37 PM your time] 🛑 SOLD AMZN at $270.76 (hit stop) after 80 min, trade 1 of 3 today
+❌ LOSS: -3.3 SAR (-0.60%)
+Balance: 1,662 SAR | Since start: 35 wins, 106 losses, net -338.0 SAR
+[3:05 PM New York | 11:05 PM your time] ⏳ SHOP: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $173.97 | Loss right now: -3.2 SAR (-0.58%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD SHOP at $174.19 (end-of-day sale) after 334 min, trade 2 of 3 today
+❌ LOSS: -2.5 SAR (-0.46%)
+Balance: 1,659 SAR | Since start: 35 wins, 107 losses, net -340.5 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Tue Dec 22
+Today: 2 trades, -5.9 SAR (-0.35%)
+Balance: 1,659 SAR | Since start: -340.5 SAR (-17.0%), 35 wins, 107 losses, net -340.5 SAR
+

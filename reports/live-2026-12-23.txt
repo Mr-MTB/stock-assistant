@@ -1,0 +1,48 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Wed Dec 23 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.03% today ✅
+1. UNH: buy above $347.95 (volume 4% of a normal day already) 📰
+2. AAPL: buy above $342.95 (volume 2% of a normal day already) 📰
+3. MRK: buy above $138.29 (volume 2% of a normal day already) 📰
+4. LLY: buy above $1330.23 (volume 1% of a normal day already)
+5. PYPL: buy above $55.85 (volume 1% of a normal day already)
+Up to 3 trades today, about 553 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT MRK (trade 1 of 3 today): 1.0644 shares at $138.58 (≈ 553 SAR)
+Stop $137.60 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.02% today ✅
+📰 News (last 24 hours):
+• Merck Sharp & Dohme Research Sites Receive AAHRPP Accreditation
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] Skipped LLY: its stop would be too close or too far.
+[9:44 AM New York | 5:44 PM your time] ✅ BOUGHT PYPL (trade 2 of 3 today): 2.6396 shares at $55.88 (≈ 553 SAR)
+Stop $55.70 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.32% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:49 AM New York | 5:49 PM your time] ⚠️ MRK is close to the STOP: now $137.82, stop $137.60
+Loss right now: -4.2 SAR (-0.76%)
+[9:49 AM New York | 5:49 PM your time] ✅ BOUGHT UNH (trade 3 of 3 today): 0.4238 shares at $348.08 (≈ 553 SAR)
+Stop $345.96 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.36% today ✅
+📰 News (last 24 hours):
+• Raymond James Analysts Comment on UnitedHealth Group Guidance
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:52 AM New York | 5:52 PM your time] 🛑 SOLD MRK at $137.54 (hit stop) after 16 min, trade 1 of 3 today
+❌ LOSS: -5.3 SAR (-0.96%)
+Balance: 1,654 SAR | Since start: 35 wins, 108 losses, net -345.8 SAR
+[10:05 AM New York | 6:05 PM your time] ⚠️ PYPL is close to the STOP: now $55.74, stop $55.70
+Loss right now: -2.5 SAR (-0.45%)
+[10:10 AM New York | 6:10 PM your time] 🛑 SOLD PYPL at $55.67 (hit stop) after 26 min, trade 2 of 3 today
+❌ LOSS: -3.2 SAR (-0.59%)
+Balance: 1,651 SAR | Since start: 35 wins, 109 losses, net -349.1 SAR
+[12:58 PM New York | 8:58 PM your time] ⚠️ UNH is close to the STOP: now $346.25, stop $345.96
+Loss right now: -4.1 SAR (-0.74%)
+[1:07 PM New York | 9:07 PM your time] 🛑 SOLD UNH at $345.75 (hit stop) after 198 min, trade 3 of 3 today
+❌ LOSS: -4.9 SAR (-0.88%)
+Balance: 1,646 SAR | Since start: 35 wins, 110 losses, net -353.9 SAR
+[2:12 PM New York | 10:12 PM your time] 📊 End of day, Wed Dec 23
+Today: 3 trades, -13.4 SAR (-0.81%)
+Balance: 1,646 SAR | Since start: -353.9 SAR (-17.7%), 35 wins, 110 losses, net -353.9 SAR
+

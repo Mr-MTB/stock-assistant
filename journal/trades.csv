@@ -141,3 +141,6 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-12-21,AAPL,3,9:41 AM,3:20 PM,339,340.5700,341.5760,338.4225,,148.6600,0.1265,0.0851,win,time,0.5252,no,,0.0638,1.2263,-0.4468
 2026-12-22,AMZN,1,10:18 AM,11:37 AM,80,271.8260,270.7580,270.7550,,148.0200,-0.8918,-0.6025,loss,stop,-0.4613,yes,Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit | NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers,0.0433,0.5866,0.4657
 2026-12-22,SHOP,2,9:46 AM,3:20 PM,334,174.6180,174.1880,172.7650,,148.0200,-0.6750,-0.4560,loss,time,-0.5700,yes,"Shopify Unveils AI-Powered Platform ""Shell"" | Shopify Participates in OpenAI's New 'Voyager' AI Testing Program",0.0372,1.7184,-0.5932
+2026-12-23,MRK,3,9:36 AM,9:52 AM,16,138.5820,137.5400,137.6000,,147.5000,-1.4176,-0.9611,loss,stop,-0.0233,yes,Merck Sharp & Dohme Research Sites Receive AAHRPP Accreditation,0.0158,0.9979,0.5508
+2026-12-23,PYPL,5,9:44 AM,10:10 AM,26,55.8800,55.6700,55.7050,,147.5000,-0.8635,-0.5854,loss,stop,0.3170,no,,0.0115,0.5382,0.0629
+2026-12-23,UNH,1,9:49 AM,1:07 PM,198,348.0800,345.7520,345.9575,,147.5000,-1.2952,-0.8781,loss,stop,0.3623,yes,Raymond James Analysts Comment on UnitedHealth Group Guidance,0.0364,1.1485,-0.0436

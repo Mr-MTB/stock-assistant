@@ -1,0 +1,49 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Thu Dec 24 picks: watching for breakouts until 7:50 PM (your time)
+Market (S&P 500): +0.40% today ✅
+1. NVDA: buy above $142.34 (volume 4% of a normal day already) 📰
+2. META: buy above $737.09 (volume 3% of a normal day already) 📰
+3. MU: buy above $774.78 (volume 3% of a normal day already) 📰
+4. INTU: buy above $283.89 (volume 2% of a normal day already) 📰
+5. ADBE: buy above $209.23 (volume 2% of a normal day already) 📰
+Up to 3 trades today, about 549 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT META (trade 1 of 3 today): 0.1984 shares at $737.41 (≈ 549 SAR)
+Stop $733.41 | No fixed target: it rides until 8:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.39% today ✅
+📰 News (last 24 hours):
+• Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns
+• Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT INTU (trade 2 of 3 today): 0.5142 shares at $284.53 (≈ 549 SAR)
+Stop $282.31 | No fixed target: it rides until 8:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.39% today ✅
+📰 News (last 24 hours):
+• Citigroup Adjusts Price Target on Intuit to $320 From $343
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT ADBE (trade 3 of 3 today): 0.6985 shares at $209.45 (≈ 549 SAR)
+Stop $208.10 | No fixed target: it rides until 8:20 PM (your time) unless the stop is hit
+Market (S&P 500): +0.39% today ✅
+📰 News (last 24 hours):
+• Omnicom's Adobe Practice Releases Report on AI and Operating Models in Insurance
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[12:05 PM New York | 8:05 PM your time] ⏳ META: 15 minutes left before the end-of-day sale (8:20 PM your time).
+Now $737.62 | Loss right now: -1.0 SAR (-0.18%)
+[12:05 PM New York | 8:05 PM your time] ⏳ INTU: 15 minutes left before the end-of-day sale (8:20 PM your time).
+Now $284.60 | Loss right now: -1.0 SAR (-0.19%)
+[12:05 PM New York | 8:05 PM your time] ⏳ ADBE: 15 minutes left before the end-of-day sale (8:20 PM your time).
+Now $210.00 | Profit right now: +0.3 SAR (+0.05%)
+[12:20 PM New York | 8:20 PM your time] ⏰ SOLD META at $736.30 (end-of-day sale) after 164 min, trade 1 of 3 today
+❌ LOSS: -2.0 SAR (-0.36%)
+Balance: 1,644 SAR | Since start: 35 wins, 111 losses, net -355.9 SAR
+[12:20 PM New York | 8:20 PM your time] ⏰ SOLD INTU at $284.49 (end-of-day sale) after 164 min, trade 2 of 3 today
+❌ LOSS: -1.2 SAR (-0.22%)
+Balance: 1,643 SAR | Since start: 35 wins, 112 losses, net -357.1 SAR
+[12:20 PM New York | 8:20 PM your time] ⏰ SOLD ADBE at $210.22 (end-of-day sale) after 164 min, trade 3 of 3 today
+✅ WIN: +0.9 SAR (+0.16%)
+Balance: 1,644 SAR | Since start: 36 wins, 112 losses, net -356.3 SAR
+[12:20 PM New York | 8:20 PM your time] 📊 End of day, Thu Dec 24
+Today: 3 trades, -2.4 SAR (-0.14%)
+Balance: 1,644 SAR | Since start: -356.3 SAR (-17.8%), 36 wins, 112 losses, net -356.3 SAR
+

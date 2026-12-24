@@ -144,3 +144,6 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-12-23,MRK,3,9:36 AM,9:52 AM,16,138.5820,137.5400,137.6000,,147.5000,-1.4176,-0.9611,loss,stop,-0.0233,yes,Merck Sharp & Dohme Research Sites Receive AAHRPP Accreditation,0.0158,0.9979,0.5508
 2026-12-23,PYPL,5,9:44 AM,10:10 AM,26,55.8800,55.6700,55.7050,,147.5000,-0.8635,-0.5854,loss,stop,0.3170,no,,0.0115,0.5382,0.0629
 2026-12-23,UNH,1,9:49 AM,1:07 PM,198,348.0800,345.7520,345.9575,,147.5000,-1.2952,-0.8781,loss,stop,0.3623,yes,Raymond James Analysts Comment on UnitedHealth Group Guidance,0.0364,1.1485,-0.0436
+2026-12-24,META,2,9:36 AM,12:20 PM,164,737.4080,736.3020,733.4075,,146.3100,-0.5265,-0.3598,loss,time,0.3914,yes,Meta Ordered to Halt Sales of Smart Glasses in Netherlands Over Privacy Concerns | Meta Platforms COO Javier Olivan Sells Shares Worth Over $1 Million,0.0335,0.9990,0.2033
+2026-12-24,INTU,4,9:36 AM,12:20 PM,164,284.5340,284.4940,282.3150,,146.3100,-0.3278,-0.2240,loss,time,0.3914,yes,Citigroup Adjusts Price Target on Intuit to $320 From $343,0.0239,1.1138,0.9893
+2026-12-24,ADBE,5,9:36 AM,12:20 PM,164,209.4540,210.2200,208.1000,,146.3100,0.2273,0.1553,win,time,0.3914,yes,Omnicom's Adobe Practice Releases Report on AI and Operating Models in Insurance,0.0217,1.0802,0.9167

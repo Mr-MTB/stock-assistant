@@ -1,0 +1,26 @@
+[9:48 AM New York | 5:48 PM your time] Run started at 9:48 AM New York (5:48 PM your time).
+[9:48 AM New York | 5:48 PM your time] 👀 Mon Dec 28 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.61% today ✅
+1. COST: buy above $1058.73 (volume 2% of a normal day already)
+2. GE: buy above $360.76 (volume 2% of a normal day already)
+3. PEP: buy above $142.22 (volume 1% of a normal day already)
+4. XOM: buy above $161.51 (volume 1% of a normal day already) 📰
+5. SBUX: buy above $107.07 (volume 1% of a normal day already)
+Up to 3 trades today, about 548 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:48 AM New York | 5:48 PM your time] Started late, so breakouts before 9:47 AM New York are skipped.
+[9:48 AM New York | 5:48 PM your time] ✅ BOUGHT PEP (trade 1 of 3 today): 1.0268 shares at $142.28 (≈ 548 SAR)
+Stop $141.87 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.59% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:01 AM New York | 6:01 PM your time] ⚠️ PEP is close to the STOP: now $141.95, stop $141.87
+Loss right now: -2.4 SAR (-0.44%)
+[2:53 PM New York | 10:53 PM your time] 🛑 SOLD PEP at $141.85 (hit stop) after 305 min, trade 1 of 3 today
+❌ LOSS: -2.8 SAR (-0.51%)
+Balance: 1,641 SAR | Since start: 36 wins, 113 losses, net -359.1 SAR
+[2:53 PM New York | 10:53 PM your time] 📊 End of day, Mon Dec 28
+Today: 1 trade, -2.8 SAR (-0.17%)
+Balance: 1,641 SAR | Since start: -359.1 SAR (-18.0%), 36 wins, 113 losses, net -359.1 SAR
+

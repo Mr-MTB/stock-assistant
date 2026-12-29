@@ -1,0 +1,48 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Tue Dec 29 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.04% today ✅
+1. NVDA: buy above $143.12 (volume 5% of a normal day already) 📰
+2. BA: buy above $162.19 (volume 1% of a normal day already)
+3. CSCO: buy above $132.71 (volume 1% of a normal day already) 📰
+4. ABBV: buy above $293.54 (volume 1% of a normal day already)
+5. MCD: buy above $287.88 (volume 1% of a normal day already)
+Up to 3 trades today, about 547 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT CSCO (trade 1 of 3 today): 1.0947 shares at $133.23 (≈ 547 SAR)
+Stop $132.28 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.05% today ✅
+📰 News (last 24 hours):
+• Cisco Employees Support Local Community in Kraków During Holiday Season
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:37 AM New York | 5:37 PM your time] ✅ BOUGHT ABBV (trade 2 of 3 today): 0.4958 shares at $294.14 (≈ 547 SAR)
+Stop $292.96 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.03% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:41 AM New York | 5:41 PM your time] ✅ BOUGHT BA (trade 3 of 3 today): 0.8980 shares at $162.41 (≈ 547 SAR)
+Stop $161.80 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.04% today ✅
+📰 No news about it in the last 24 hours.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[10:12 AM New York | 6:12 PM your time] ⚠️ BA is close to the STOP: now $161.94, stop $161.80
+Loss right now: -2.8 SAR (-0.50%)
+[10:15 AM New York | 6:15 PM your time] 🛑 SOLD BA at $161.76 (hit stop) after 34 min, trade 1 of 3 today
+❌ LOSS: -3.4 SAR (-0.61%)
+Balance: 1,638 SAR | Since start: 36 wins, 114 losses, net -362.4 SAR
+[10:20 AM New York | 6:20 PM your time] ⚠️ ABBV is close to the STOP: now $293.25, stop $292.96
+Loss right now: -2.8 SAR (-0.52%)
+[3:05 PM New York | 11:05 PM your time] ⏳ CSCO: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $134.62 | Profit right now: +4.6 SAR (+0.83%)
+[3:05 PM New York | 11:05 PM your time] ⏳ ABBV: 15 minutes left before the end-of-day sale (11:20 PM your time).
+Now $295.67 | Profit right now: +1.7 SAR (+0.31%)
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD CSCO at $135.06 (end-of-day sale) after 344 min, trade 2 of 3 today
+✅ WIN: +6.4 SAR (+1.16%)
+Balance: 1,644 SAR | Since start: 37 wins, 114 losses, net -356.1 SAR
+[3:20 PM New York | 11:20 PM your time] ⏰ SOLD ABBV at $295.78 (end-of-day sale) after 343 min, trade 3 of 3 today
+✅ WIN: +1.9 SAR (+0.34%)
+Balance: 1,646 SAR | Since start: 38 wins, 114 losses, net -354.2 SAR
+[3:20 PM New York | 11:20 PM your time] 📊 End of day, Tue Dec 29
+Today: 3 trades, +4.9 SAR (+0.30%)
+Balance: 1,646 SAR | Since start: -354.2 SAR (-17.7%), 38 wins, 114 losses, net -354.2 SAR
+

@@ -1,0 +1,37 @@
+[9:28 AM New York | 5:28 PM your time] Run started at 9:28 AM New York (5:28 PM your time).
+[9:35 AM New York | 5:35 PM your time] 👀 Thu Dec 31 picks: watching for breakouts until 10:50 PM (your time)
+Market (S&P 500): -0.38% today ✅
+1. UNH: buy above $350.76 (volume 3% of a normal day already) 📰
+2. XOM: buy above $163.43 (volume 2% of a normal day already) 📰
+3. INTU: buy above $276.83 (volume 1% of a normal day already)
+4. WMT: buy above $123.60 (volume 1% of a normal day already)
+5. LLY: buy above $1342.44 (volume 1% of a normal day already) 📰
+Up to 3 trades today, about 543 SAR each. The first ones to break out get bought.
+📰 = news about the stock in the last 24 hours
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ✅ BOUGHT LLY (trade 1 of 3 today): 0.1079 shares at $1342.83 (≈ 543 SAR)
+Stop $1339.26 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.44% today ✅
+📰 News (last 24 hours):
+• Eli Lilly Announces Savings Program for Zepbound
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:36 AM New York | 5:36 PM your time] ⚠️ LLY is close to the STOP: now $1339.59, stop $1339.26
+Loss right now: -2.5 SAR (-0.45%)
+[9:42 AM New York | 5:42 PM your time] 🛑 SOLD LLY at $1339.27 (hit stop) after 6 min, trade 1 of 3 today
+❌ LOSS: -2.6 SAR (-0.47%)
+Balance: 1,628 SAR | Since start: 38 wins, 118 losses, net -372.2 SAR
+[9:46 AM New York | 5:46 PM your time] ✅ BOUGHT UNH (trade 2 of 3 today): 0.4131 shares at $350.76 (≈ 543 SAR)
+Stop $349.57 | No fixed target: it rides until 11:20 PM (your time) unless the stop is hit
+Market (S&P 500): -0.63% today ✅
+📰 News (last 24 hours):
+• Texas Business Court Rules in MD Anderson Cancer Center v. UnitedHealthcare of Texas, Inc.
+Past success rate of this setup: 32% (56 of 177 trades won, 2026-07-16 to 2026-10-08).
+[9:47 AM New York | 5:47 PM your time] ⚠️ UNH is close to the STOP: now $349.85, stop $349.57
+Loss right now: -2.6 SAR (-0.47%)
+[9:49 AM New York | 5:49 PM your time] 🛑 SOLD UNH at $349.78 (hit stop) after 4 min, trade 2 of 3 today
+❌ LOSS: -2.7 SAR (-0.49%)
+Balance: 1,625 SAR | Since start: 38 wins, 119 losses, net -374.9 SAR
+[2:50 PM New York | 10:50 PM your time] 📊 End of day, Thu Dec 31
+Today: 2 trades, -5.2 SAR (-0.32%)
+Balance: 1,625 SAR | Since start: -374.9 SAR (-18.7%), 38 wins, 119 losses, net -374.9 SAR
+

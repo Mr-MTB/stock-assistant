@@ -154,3 +154,5 @@ date,symbol,rank,entry_time_ny,exit_time_ny,minutes,entry,exit,stop,target,inves
 2026-12-30,PFE,5,9:36 AM,9:50 AM,14,26.8000,26.6900,26.7075,,146.2800,-0.9070,-0.6200,loss,stop,0.0156,yes,"Pfizer Partners with PAHO, Argentina, and Sinergium for Regional Vaccine Production",0.0130,0.4300,0.0000
 2026-12-30,ABT,1,9:41 AM,9:50 AM,9,113.2000,111.7400,111.8050,,146.2800,-2.1919,-1.4984,loss,stop,0.0394,no,,0.1745,2.3436,3.3265
 2026-12-30,PLTR,4,9:36 AM,12:52 PM,196,211.9060,210.8900,210.7700,,146.2800,-1.0078,-0.6890,loss,stop,0.0156,yes,"Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",0.0167,0.9709,0.7361
+2026-12-31,LLY,5,9:36 AM,9:42 AM,6,1342.8340,1339.2720,1339.2600,,144.9100,-0.6883,-0.4750,loss,stop,-0.4359,yes,Eli Lilly Announces Savings Program for Zepbound,0.0073,0.4738,-0.2198
+2026-12-31,UNH,1,9:46 AM,9:49 AM,4,350.7620,349.7760,349.5700,,144.9100,-0.7112,-0.4908,loss,stop,-0.6257,yes,"Texas Business Court Rules in MD Anderson Cancer Center v. UnitedHealthcare of Texas, Inc.",0.0316,0.6794,-0.1315
